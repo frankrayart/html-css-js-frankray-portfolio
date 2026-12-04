@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore selected artwork by Frank Raymond Art Studio."
+    />
+    <title>Frank Raymond Art Studio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#">Frank Raymond Art Studio</a>
+      <nav id="desktop-nav">
+        <div>
+          <ul class="nav-links">
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="https://www.etsy.com/shop/FrankRayArtStudio?dd_referrer=">Etsy Shop</a></li>
+          </ul>
+        </div>
+      </nav>
+      <nav id="hamburger-nav">
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#gallery" onclick="toggleMenu()">Gallery</a></li>
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+                <li><a href="https://www.etsy.com/shop/FrankRayArtStudio?dd_referrer=" 
+                  onclick="toggleMenu()">Etsy Shop</a></li>
+            </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro">
+        <span class="eyebrow">Artist portfolio</span>
+        <h1>Art is the soul made visible.</h1>
+        <p>
+          A selection of original work by Frank Raymond. Explore the collection
+          and get in touch about artwork, exhibitions, or commissions.
+        </p>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-heading">
+          <h2>Selected work</h2>
+        </div>
+
+        <div class="art-grid">
+          <figure class="artwork">
+            <img src="./assets/artwork_1.png" alt="Winter Red Barn" />
+            <figcaption>
+              <div class="title">Winter Red Barn #5</div>
+              <div class="details">Acrylic on canvas, 20" x 16", 2026</div>
+            </figcaption>
+          </figure>
+
+          <figure class="artwork">
+            <img src="./assets/artwork_2.png" alt="Describe the second artwork" />
+            <figcaption>
+              <div class="title">Winter Red Barn #2</div>
+              <div class="details">Acrylic on canvas, 12" x 9", 2026</div>
+            </figcaption>
+          </figure>
+
+          <figure class="artwork">
+            <img src="./assets/artwork_3.png" alt="Describe the third artwork" />
+            <figcaption>
+              <div class="title">Winter Red Barn #3</div>
+              <div class="details">Acrylic on canvas, 12" x 9", 2026</div>
+            </figcaption>
+          </figure>
+
+          <figure class="artwork">
+            <img src="./assets/artwork_4.png" alt="Clouds Textured" />
+            <figcaption>
+              <div class="title">Hazy Teal Clouds Textured</div>
+              <div class="details">Acrylic on canvas, 20" x 16", 2026</div>
+            </figcaption>
+          </figure>
+
+          <figure class="artwork">
+            <img src="./assets/artwork_5.png" alt="Bloom Textured" />
+            <figcaption>
+              <div class="title">Yellow Blue Bloom Textured</div>
+              <div class="details">Acrylic on canvas, 16" x 20", 2026</div>
+            </figcaption>
+          </figure>
+
+          <figure class="artwork">
+            <img src="./assets/artwork_6.png" alt="Waves Textured" />
+            <figcaption>
+              <div class="title">Blue Ocean Waves Textured</div>
+              <div class="details">Acrylic on canvas, 16" x 20", 2026</div>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-profile">
+        <h2>About the artist</h2>
+          <img src="./assets/frank_ray_profile_pic.png" alt="About Pic"
+            class="about-pic"/>
+        </div>
+        <p>
+          I'm a self-taught acrylic painter working across landscapes, abstract art, and texture. 
+          In my home studio, I make each piece by building layers and experimenting with color, texture, and technique. 
+          I let each painting unfold throughout the process, so I never know exactly how it will turn out and that's part of the fun!
+        </p>
+      </section>
+
+      <section class="contact" id="contact">
+        <h2>Get in touch</h2>
+        <p>For artwork inquiries, collaborations, or commissions:</p>
+        <a href="mailto:frankray.artstudio@gmail.com"
+          >frankray.artstudio@gmail.com</a
+        >
+        <div class="contact-links">
+        <img
+          src="./assets/instagram_logo.png"
+          alt="My Instagram Page"
+          class="icon"
+          onclick="
+            location.href = 'https://www.instagram.com/frankray.artstudio'
+          "
+        />
+        <img
+          src="./assets/etsy_logo.png"
+          alt="Buy on Etsy"
+          class="icon"
+          onclick="
+            location.href =
+              'https://www.etsy.com/shop/FrankRayArtStudio?dd_referrer='
+          "
+        />
+        </div>
+      </section>
+    </main>
+
+    <footer>© <span id="year"></span> Frank Raymond Art Studio</footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
